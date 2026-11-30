@@ -96,6 +96,7 @@ A curated list of cryptography resources and links.
 - [How to Generate Secure Random Numbers in Various Programming Languages](https://paragonie.com/blog/2016/05/how-generate-secure-random-numbers-in-various-programming-languages).
 - [Password Insecurity](https://www.netlogix.at/news/artikel/password-insecurity-part-1/) - This article is written for everybody who is interested in password security.
 - [Secure Account Recovery Made Simple](https://paragonie.com/blog/2016/09/untangling-forget-me-knot-secure-account-recovery-made-simple).
+- [The Locks Are Made of Math. AI Is Doing Math Now.](https://marcello-pichini.github.io/blog/crypto-break/) - How AI-assisted cryptanalysis could break cryptography, five levels of failure, and what to do about post-quantum migration.
 
 ### Books
 
