@@ -458,6 +458,7 @@ encryption library providing MD5, SHA1, SHA2 hashing and HMAC functionality, as 
 - [CyberChef](https://gchq.github.io/CyberChef/) - a web app for encryption, encoding, compression, and data analysis.
 - [factordb.com](http://factordb.com/) - Factordb.com is tool used to store known factorizations of any number.
 - [keybase.io](https://keybase.io/) - Keybase maps your identity to your public keys, and vice versa.
+- [MyOnlineTools WebCrypto JWT Tool](https://myonlinetools.top/tools/jwt-webtool/) - Client-side WebCrypto tool for signing, verifying, and decoding HS256, RS256, and ES256 JWTs locally in an isolated browser sandbox with zero uploads.
 
 ### Web-sites
 
