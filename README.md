@@ -94,6 +94,7 @@ A curated list of cryptography resources and links.
 ### Articles
 
 - [How to Generate Secure Random Numbers in Various Programming Languages](https://paragonie.com/blog/2016/05/how-generate-secure-random-numbers-in-various-programming-languages).
+- [Is Encryption Broken? The December 2026 NSA Warning Explained](https://postquantumcryptography.site/is-encryption-broken) - What the NSA, ONCD and CISA statements of December 2026 say about RSA, elliptic curves and post-quantum cryptography, with links to the primary sources.
 - [Password Insecurity](https://www.netlogix.at/news/artikel/password-insecurity-part-1/) - This article is written for everybody who is interested in password security.
 - [Secure Account Recovery Made Simple](https://paragonie.com/blog/2016/09/untangling-forget-me-knot-secure-account-recovery-made-simple).
 
