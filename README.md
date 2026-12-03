@@ -151,6 +151,7 @@ A curated list of cryptography resources and links.
 - [Nipe](https://github.com/GouveaHeitor/nipe) - Nipe is a script to make Tor Network your default gateway.
 - [sops](https://github.com/mozilla/sops) - sops is an editor of encrypted files that supports YAML, JSON and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key Vault and PGP.
 - [ves](https://ves.host/docs/ves-util) - End-to-end encrypted sharing via cloud repository, secure recovery through a viral network of friends in case of key loss.
+- [x509-pqc-pin](https://github.com/theinfosiast-cloud-developer/x509-pqc-pin) - Pure-Python zero-dependency ASN.1 DER X.509 chain inspector, OpenSSL-matching SPKI pin-sha256 calculator, CA/B Forum SC-081 lifetime auditor, and NIST FIPS 204/205 Post-Quantum OID detector.
 
 ### Plugins
 
