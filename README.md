@@ -458,6 +458,7 @@ encryption library providing MD5, SHA1, SHA2 hashing and HMAC functionality, as 
 - [CyberChef](https://gchq.github.io/CyberChef/) - a web app for encryption, encoding, compression, and data analysis.
 - [factordb.com](http://factordb.com/) - Factordb.com is tool used to store known factorizations of any number.
 - [keybase.io](https://keybase.io/) - Keybase maps your identity to your public keys, and vice versa.
+- [Tahsin](https://tahsin-pqc.github.io/tahsin/) - Free browser-only post-quantum cryptography readiness planner in Arabic and English: reads crypto scanner output, scores quantum risk per asset and builds a P0-P3 migration plan.
 
 ### Web-sites
 
