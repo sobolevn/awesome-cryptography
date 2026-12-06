@@ -390,6 +390,7 @@ encryption library providing MD5, SHA1, SHA2 hashing and HMAC functionality, as 
 - [elliptic-curves](https://github.com/RustCrypto/elliptic-curves) - Collection of pure Rust elliptic curve implementations: NIST P-224, P-256, P-384, P-521, secp256k1, SM2.
 - [formats](https://github.com/RustCrypto/formats) - Cryptography-related format encoders/decoders: DER, PEM, PKCS, PKIX.
 - [hashes](https://github.com/RustCrypto/hashes) - Collection of cryptographic hash functions written in pure Rust.
+- [latticegate](https://github.com/BetaBots-LLC/latticegate) - Post-quantum ML-KEM and ML-DSA in safe Rust, with ML-DSA tokens (RFC 9964), a CLI and a WebAssembly package; experimental and unaudited.
 - [mundane](https://github.com/google/mundane) - is a Rust cryptography library backed by BoringSSL that is difficult to misuse, ergonomic, and performant.
 - [ockam](https://github.com/ockam-network/ockam) - is a Rust library for end-to-end encryption and mutual authentication.
 - [octavo](https://github.com/libOctavo/octavo) - Highly modular & configurable hash & crypto library.
