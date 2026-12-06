@@ -362,6 +362,7 @@ encryption library providing MD5, SHA1, SHA2 hashing and HMAC functionality, as 
 - [django-cryptography](https://github.com/georgemarshall/django-cryptography) - Easily encrypt data in Django.
 - [ecdsa](https://github.com/tlsfuzzer/python-ecdsa) - An easy-to-use implementation of ECC with support for ECDSA and ECDH.
 - [hashids](https://github.com/davidaurelio/hashids-python) - Implementation of [hashids](http://hashids.org) in Python.
+- [kpf432-shield](https://github.com/OMNISAVALON/kpf432-pqc-shield) - Zero-dependency Python CLI and MCP server for post-quantum cryptography readiness, CycloneDX 1.6 CBOM, SARIF 2.1.0, and live TLS/SSH/WireGuard perimeter auditing.
 - [paramiko](http://www.paramiko.org/) - Python implementation of the SSHv2 protocol, providing both client and server functionality.
 - [Privy](https://github.com/ofek/privy) - An easy, fast lib to correctly password-protect your data.
 - [pycryptodome](https://github.com/Legrandin/pycryptodome) - Self-contained Python package of low-level cryptographic primitives.
