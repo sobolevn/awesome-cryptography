@@ -267,6 +267,7 @@ A curated list of cryptography resources and links.
 
 - [asmCrypto](https://github.com/vibornoff/asmcrypto.js/) - JavaScript implementation of popular cryptographic utilities with performance in mind.
 - [bcrypt-Node.js](https://github.com/shaneGirish/bcrypt-Node.js) - Native implementation of bcrypt for Node.js.
+- [cifer-sdk](https://github.com/cifer-security/cifer-sdk) - Post-quantum, zero-key encryption SDK using NIST FIPS 203 (ML-KEM-768) and AES-256-GCM across threshold enclaves.
 - [cifre](https://github.com/openpeer/cifre) - Fast crypto toolkit for modern client-side JavaScript.
 - [closure-library](https://github.com/google/closure-library/tree/master/closure/goog/crypt) - Google's common JavaScript library.
 - [cryptico](https://github.com/wwwtyro/cryptico) - Easy-to-use encryption system utilizing RSA and AES for JavaScript.
