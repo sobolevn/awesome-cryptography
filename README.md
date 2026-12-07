@@ -162,6 +162,7 @@ A curated list of cryptography resources and links.
 ### Playgrounds
 
 - [Cryptography Playground](https://vishwas1.github.io/crypto/index.html#/crypto) - A simple web tool to play and learn basic concepts of cryptography like, hashing, symmetric, asymmetric, zkp etc.
+- [ValkNet Playground](https://valknet-playground.valknet.workers.dev/) - Browser playground for hybrid X25519 + ML-KEM-768 (FIPS 203) encryption and Solana stealth-address derivation, with a pure-JS ML-KEM checked against OpenSSL.
 
 ## Frameworks and Libs
 
