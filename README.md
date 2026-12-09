@@ -243,6 +243,7 @@ A curated list of cryptography resources and links.
 
 ### Go
 
+- [chainpq](https://github.com/Pantani/chainpq) - Experimental post-quantum HD wallet toolkit: BIP-39 mnemonics, PQHD derivation, and ML-DSA (FIPS 204) signatures.
 - [crypto](https://golang.org/pkg/crypto/) - Official Website Resources.
 - [dkeyczar](https://github.com/dgryski/dkeyczar) - Port of Google's Keyczar cryptography library to Go.
 - [gocrypto](https://github.com/kisom/gocrypto) - Example source code for the Practical Crypto with Go book.
