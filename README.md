@@ -381,6 +381,7 @@ encryption library providing MD5, SHA1, SHA2 hashing and HMAC functionality, as 
 
 ### Rust
 
+- [Abri](https://github.com/bhesaniaaarish/abri) - Hybrid post-quantum encryption and signatures that weave ML-KEM, FrodoKEM, HQC and P-384 keys with a pairwise secret, so data survives the break of any single public-key algorithm.
 - [AEADs](https://github.com/RustCrypto/AEADs) - Authenticated Encryption with Associated Data Algorithms: high-level encryption ciphers.
 - [BLAKE3](https://github.com/BLAKE3-team/BLAKE3) - is official Rust and C implementations of the BLAKE3 cryptographic hash function.
 - [botan-rs](https://github.com/randombit/botan-rs) - Botan bindings for Rust.
