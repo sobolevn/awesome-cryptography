@@ -162,7 +162,7 @@ A curated list of cryptography resources and links.
 ### Playgrounds
 
 - [Cryptography Playground](https://vishwas1.github.io/crypto/index.html#/crypto) - A simple web tool to play and learn basic concepts of cryptography like, hashing, symmetric, asymmetric, zkp etc.
-- [CryptoLab](https://github.com/cybergorisrepo-cmyk/cryptolab) - Desktop app to learn cryptography by building toy ciphers and attacking them, from number theory and RSA to elliptic curves, lattices and post-quantum benchmarks.
+- [CryptoLab](https://github.com/KoolHippoLLC/cryptolab) - Desktop app to learn cryptography by building toy ciphers and attacking them, from number theory and RSA to elliptic curves, lattices and post-quantum benchmarks.
 
 ## Frameworks and Libs
 
