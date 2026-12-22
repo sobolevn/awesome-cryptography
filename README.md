@@ -158,6 +158,7 @@ A curated list of cryptography resources and links.
 
 - [git-crypt](https://github.com/AGWA/git-crypt) - Transparent file encryption in git.
 - [git-secret](https://sobolevn.github.io/git-secret/) - Bash-tool to store your private data inside a git repository.
+- [Vestige](https://github.com/samvallad33/vestige) - Local-first Rust nervous system for AI coding agents using BLAKE3 hash-chained logs, SHA-256 checksums, and offline Ed25519 did:key in-toto Statement v1 DSSE envelopes to sign and verify proof-carrying commits and pull requests.
 
 ### Playgrounds
 
