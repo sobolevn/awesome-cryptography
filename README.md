@@ -96,6 +96,7 @@ A curated list of cryptography resources and links.
 - [How to Generate Secure Random Numbers in Various Programming Languages](https://paragonie.com/blog/2016/05/how-generate-secure-random-numbers-in-various-programming-languages).
 - [Password Insecurity](https://www.netlogix.at/news/artikel/password-insecurity-part-1/) - This article is written for everybody who is interested in password security.
 - [Secure Account Recovery Made Simple](https://paragonie.com/blog/2016/09/untangling-forget-me-knot-secure-account-recovery-made-simple).
+- [What my server can and can't read: designing GhostShare's encryption](https://jkartik.in/blog/zero-knowledge-sharing/) - How a sharing app encrypts notes and files in the browser, the step in joining a room that weakens it, and how to fix that.
 
 ### Books
 
